@@ -127,9 +127,5 @@ Session.vim
 tags
 
 # End of https://www.gitignore.io/api/macos,vim,intellij,scala,sbt,git
-/lab_1/auth_examples/forms_auth/sessions.json
-/lab_1/auth_examples/forms_auth/sessions.json
-/node_modules/
-/lab_2/.env
-/.env
-/lab_4/sessions.json
+
+/simulation_verification_results.csv
