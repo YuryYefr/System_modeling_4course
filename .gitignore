@@ -129,3 +129,4 @@ tags
 # End of https://www.gitignore.io/api/macos,vim,intellij,scala,sbt,git
 
 /simulation_verification_results.csv
+/petri_models_summary.csv
